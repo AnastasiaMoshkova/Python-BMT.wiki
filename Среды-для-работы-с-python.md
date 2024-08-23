@@ -37,3 +37,5 @@
 
 ![Снимок экрана (10)](https://github.com/user-attachments/assets/67afaf4e-94f2-4b73-949b-d203458c1e3a)
 
+5. Запуск скрипта в PyCharm. PyCharm — это кроссплатформенная интегрированная среда разработки для языка программирования Python, разработанная компанией JetBrains на основе IntelliJ IDEA. Перейдите на сайт https://www.jetbrains.com/ru-ru/pycharm/ и скачайте Community версию.
+

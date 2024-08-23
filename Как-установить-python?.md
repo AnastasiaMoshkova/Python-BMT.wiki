@@ -16,6 +16,11 @@
 5. перейдите в папку с .exe файлом
 ![Снимок экрана (4)](https://github.com/user-attachments/assets/d38672e1-bfc4-44c2-b160-ca9127779da8)
 
-6. Запустите установщик, убедитесь что внизу поставлено 2 галочки
+6. Запустите установщик, убедитесь что внизу поставлено 2 галочки и нажмите Install now
 ![Снимок экрана (5)](https://github.com/user-attachments/assets/60950e49-3313-4496-9714-5eab38b69157)
+
+7. Убедитесь, что python установлен, наберите в командной строке (cmd) python и нажмите Enter
+Чтобы открыть командную строку - наберите в поиске Windows cmd
+
+<img width="675" alt="6" src="https://github.com/user-attachments/assets/38fb7423-9619-4932-aeff-d1653e196b0c">
 

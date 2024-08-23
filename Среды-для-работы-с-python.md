@@ -33,3 +33,7 @@
 
 ![Снимок экрана (9)](https://github.com/user-attachments/assets/3ee5f8eb-bc92-4578-a264-15671a450b2f)
 
+Здесь также можно ввести простой код и получить результат выполнения нажав на треугольник сбоку.
+
+![Снимок экрана (10)](https://github.com/user-attachments/assets/67afaf4e-94f2-4b73-949b-d203458c1e3a)
+

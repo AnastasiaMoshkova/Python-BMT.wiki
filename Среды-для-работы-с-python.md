@@ -22,3 +22,8 @@ _pip install jupyter_
 Создайте notebook, нажмите new и выберете notebook
 ![Снимок экрана (6)](https://github.com/user-attachments/assets/a31d0d3e-c8a1-4d5f-85e7-381f29e8dc36)
 
+Появится вторая вкладка с новым блокнотом. В предлагаемом окне нажимайте Select.
+
+![Снимок экрана (7)](https://github.com/user-attachments/assets/a6c9f4a9-23d2-449a-93d5-546c69a5e550)
+
+Теперь можно и тут написать свою программу Hello world! Набираем в ячейке _print("Hello world!")_ и нажмем треугольник на верхней панели. 
